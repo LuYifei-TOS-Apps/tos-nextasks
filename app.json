@@ -1,0 +1,33 @@
+{
+  "id": "nextasks",
+  "recipe": "nextasks-v1",
+  "version": "0.8.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-nextasks#readme",
+  "official": "https://github.com/DerKezorm/nextasks",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "NexTasks",
+      "auth": "DerKezorm and contributors",
+      "descript": "Manage shared task spaces, lists, due dates and assignments on a self-hosted server.",
+      "important": "Use TCP 19153 on a trusted network. The first operator account needs the generated setup code.",
+      "release_note": "Initial TOS package for NexTasks 0.8.0."
+    },
+    "zh-cn": {
+      "name": "NexTasks",
+      "auth": "DerKezorm 及贡献者",
+      "descript": "在 NAS 上管理共享任务空间、清单、到期时间和分工。",
+      "important": "请在可信网络使用 TCP 19153 端口。首次创建管理员需要读取初始化代码。",
+      "release_note": "NexTasks 0.8.0 的首个 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "NexTasks",
+      "auth": "DerKezorm 及貢獻者",
+      "descript": "在 NAS 上管理共用工作空間、清單、到期時間和分工。",
+      "important": "請在可信網絡使用 TCP 19153 連接埠。首次建立管理員需要讀取設定代碼。",
+      "release_note": "NexTasks 0.8.0 的首個 TOS 安裝套件。"
+    }
+  }
+}
